@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Authentification requise.",
+  "ender.security.access_denied": "Accès refusé.",
+  "ender.security.csrf_invalid": "Jeton CSRF invalide."
+}

@@ -1,0 +1,27 @@
+{
+  "name": "ender/http-security",
+  "description": "Optional HTTP authentication, authorization and CSRF middleware.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "authors": [
+    {
+      "name": "Damien James Ramon",
+      "email": "kizuna@galactic-shrine.com"
+    }
+  ],
+  "require": {
+    "php": "^8.4",
+    "ender/http-kernel": "^0.1",
+    "ender/http-foundation": "^0.1",
+    "ender/security": "^0.1",
+    "ender/authentication": "^0.1",
+    "ender/security-csrf": "^0.1",
+    "ender/session": "^0.1",
+    "galactic-shrine/translation-contracts": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\Bridge\\HttpSecurity\\": ""
+    }
+  }
+}
