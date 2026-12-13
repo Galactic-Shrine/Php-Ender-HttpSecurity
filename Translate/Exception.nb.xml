@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Autentisering kreves.</text>
+  <text key="ender.security.access_denied">Tilgang nektet.</text>
+  <text key="ender.security.csrf_invalid">Ugyldig CSRF-token.</text>
+</translations>

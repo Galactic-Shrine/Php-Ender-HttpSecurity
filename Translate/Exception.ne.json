@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "सत्यापनको आवश्यकता छ ।",
+  "ender.security.access_denied": "प्रवेश अस्वीकार गरेको छ ।",
+  "ender.security.csrf_invalid": "अस्थायी सीएसआरएफ को लाग्थ्यो ।"
+}

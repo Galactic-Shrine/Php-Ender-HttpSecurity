@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">സത്യനിഷേധം ആവശ്യമാണ്.</text>
+  <text key="ender.security.access_denied">Access നിഷേധിച്ചു</text>
+  <text key="ender.security.csrf_invalid">CSRF ടോണുകൾ</text>
+</translations>

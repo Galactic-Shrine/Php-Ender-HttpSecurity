@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pa" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.security.unauthorized" xml:space="preserve"><source>Authentication required.</source><target>ਆਟੋਮੈਟਿਕਤਾ ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>ਪ੍ਰਾਈਵੇਟ ਜਵਾਬ</target></trans-unit>
+      <trans-unit id="ender.security.csrf_invalid" xml:space="preserve"><source>Invalid CSRF token.</source><target>ਨੁਕਸਾਨ CSRF token.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

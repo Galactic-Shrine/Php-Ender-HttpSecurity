@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Ukucaciswa isicelo.</text>
+  <text key="ender.security.access_denied">Ukulungiswa.</text>
+  <text key="ender.security.csrf_invalid">I-CSRF token yokusebenza.</text>
+</translations>

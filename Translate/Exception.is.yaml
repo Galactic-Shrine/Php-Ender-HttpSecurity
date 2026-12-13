@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Ákvarðan er nauðsynleg."
+ender.security.access_denied: "Aðgangur var neitaður."
+ender.security.csrf_invalid: "Vinsamlegur CSRF tókinn."

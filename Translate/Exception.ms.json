@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Perlu pengesahan oleh XEVE.",
+  "ender.security.access_denied": "Akses ditolak.",
+  "ender.security.csrf_invalid": "Token CSRF tidak sah."
+}

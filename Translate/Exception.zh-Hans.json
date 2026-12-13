@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "需要身份验证。",
+  "ender.security.access_denied": "访问被拒绝。",
+  "ender.security.csrf_invalid": "CSRF 令牌无效。"
+}

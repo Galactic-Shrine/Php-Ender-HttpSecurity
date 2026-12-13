@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Moka le Moka.",
+  "ender.security.access_denied": "Moka ya Moka.",
+  "ender.security.csrf_invalid": "Moka ya Moka ya Moka"
+}

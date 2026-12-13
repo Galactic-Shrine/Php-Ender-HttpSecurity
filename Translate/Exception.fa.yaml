@@ -1,0 +1,3 @@
+ender.security.unauthorized: "تاییدیه لازم"
+ender.security.access_denied: "دسترسی انکار شده است."
+ender.security.csrf_invalid: "توکن Invalid CSRF"

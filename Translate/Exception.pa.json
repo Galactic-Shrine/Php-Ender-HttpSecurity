@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "ਆਟੋਮੈਟਿਕਤਾ ਦੀ ਲੋੜ ਹੈ.",
+  "ender.security.access_denied": "ਪ੍ਰਾਈਵੇਟ ਜਵਾਬ",
+  "ender.security.csrf_invalid": "ਨੁਕਸਾਨ CSRF token."
+}

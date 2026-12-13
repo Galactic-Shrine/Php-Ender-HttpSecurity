@@ -1,0 +1,3 @@
+ender.security.unauthorized: "ការបញ្ជាក់ដែលត្រូវការ។"
+ender.security.access_denied: "ការចូលរួមត្រូវបានគាត់បង់។"
+ender.security.csrf_invalid: "សាកល្បង CSRF សាកល្បង"

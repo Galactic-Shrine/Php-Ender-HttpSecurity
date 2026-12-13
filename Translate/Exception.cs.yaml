@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Je třeba ověřit pravost."
+ender.security.access_denied: "Přístup zamítnut."
+ender.security.csrf_invalid: "Neplatný CSRF token."

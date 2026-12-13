@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "प्रमाणीकरण की आवश्यकता है।",
+  "ender.security.access_denied": "प्रवेश देना।",
+  "ender.security.csrf_invalid": "Invalid सीएसआरएफ टोकन।"
+}

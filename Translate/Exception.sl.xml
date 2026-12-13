@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Zahteva se overovitev.</text>
+  <text key="ender.security.access_denied">Dostop zavrnjen.</text>
+  <text key="ender.security.csrf_invalid">Neveljaven žeton CSRF.</text>
+</translations>

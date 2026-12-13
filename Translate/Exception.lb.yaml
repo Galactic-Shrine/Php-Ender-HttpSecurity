@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Authentifizéierung gëtt erforderlich."
+ender.security.access_denied: "Dat gëtt negéiert."
+ender.security.csrf_invalid: "Et ass eng CSRF Token."

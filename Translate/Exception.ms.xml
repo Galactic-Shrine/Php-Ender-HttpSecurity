@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Perlu pengesahan oleh XEVE.</text>
+  <text key="ender.security.access_denied">Akses ditolak.</text>
+  <text key="ender.security.csrf_invalid">Token CSRF tidak sah.</text>
+</translations>

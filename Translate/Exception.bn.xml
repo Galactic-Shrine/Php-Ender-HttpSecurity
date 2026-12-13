@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">প্রমাণীকরণ আবশ্যক।</text>
+  <text key="ender.security.access_denied">ব্যবহারাধিকার প্রত্যাখ্যাত।</text>
+  <text key="ender.security.csrf_invalid">অবৈধ CSRF টোকেন।</text>
+</translations>

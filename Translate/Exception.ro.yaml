@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Autentificare necesară."
+ender.security.access_denied: "Acces interzis."
+ender.security.csrf_invalid: "Jetoane CSRF nevalide."

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Потребна је аутентификација.</text>
+  <text key="ender.security.access_denied">Приступ је одбијен.</text>
+  <text key="ender.security.csrf_invalid">Неважећи ЦСРФ токен.</text>
+</translations>

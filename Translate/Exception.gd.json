@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Tha an authentication àm.",
+  "ender.security.access_denied": "Dùn Dè an Iar.",
+  "ender.security.csrf_invalid": "Pàirt CSRF."
+}

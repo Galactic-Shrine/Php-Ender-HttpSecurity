@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Authenticatie vereist.",
+  "ender.security.access_denied": "Toegang geweigerd.",
+  "ender.security.csrf_invalid": "Ongeldige CSRF token."
+}

@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Altituacija reikalinga.",
+  "ender.security.access_denied": "Prisijungimas neleistas.",
+  "ender.security.csrf_invalid": "Blogas CSRF raktas."
+}

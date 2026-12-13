@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">La autenticidá ye necesaria.</text>
+  <text key="ender.security.access_denied">El accesu ye negáu.</text>
+  <text key="ender.security.csrf_invalid">El xacimientu d&#x27;un xacimientu CSRF.</text>
+</translations>

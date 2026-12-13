@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Vyžaduje sa overenie.",
+  "ender.security.access_denied": "Prístup zamietnutý.",
+  "ender.security.csrf_invalid": "Neplatný token CSRF."
+}

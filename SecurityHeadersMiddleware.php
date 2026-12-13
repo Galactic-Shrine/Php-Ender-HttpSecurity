@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Bridge\HttpSecurity;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\HttpFoundation\Request;
 use GalacticShrine\Ender\HttpFoundation\Response;
 use GalacticShrine\Ender\HttpKernel\MiddlewareInterface;
@@ -17,7 +18,12 @@ final readonly class SecurityHeadersMiddleware implements MiddlewareInterface
         private bool $EnableHsts = false,
         private int $HstsMaxAge = 31536000,
     ) {
-        if ($HstsMaxAge < 0) { throw new \InvalidArgumentException('Invalid HSTS max age.'); }
+        if ($HstsMaxAge < 0) {
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Invalid HSTS max age.'),
+                'ender.http.security_policy_invalid',
+            );
+        }
     }
 
     public function Process(Request $Request, RequestHandlerInterface $Handler): Response

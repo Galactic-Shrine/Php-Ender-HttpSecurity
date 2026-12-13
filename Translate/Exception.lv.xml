@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Nepieciešama autentifikācija.</text>
+  <text key="ender.security.access_denied">Piekļuve liegta.</text>
+  <text key="ender.security.csrf_invalid">Nederīgs CSRF marķieris.</text>
+</translations>

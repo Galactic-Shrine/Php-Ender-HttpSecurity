@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ig" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.security.unauthorized" xml:space="preserve"><source>Authentication required.</source><target>Ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na</target></trans-unit>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>Ọ bụrụ na ị na-ekwu.</target></trans-unit>
+      <trans-unit id="ender.security.csrf_invalid" xml:space="preserve"><source>Invalid CSRF token.</source><target>N&#x27;ihi na CSRF token.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Vajalik on autentimine."
+ender.security.access_denied: "Juurdepääs keelatud."
+ender.security.csrf_invalid: "Vigane CSRF token."

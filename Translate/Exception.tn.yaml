@@ -1,0 +1,3 @@
+ender.security.unauthorized: "O nama"
+ender.security.access_denied: "O nama"
+ender.security.csrf_invalid: "O nama"

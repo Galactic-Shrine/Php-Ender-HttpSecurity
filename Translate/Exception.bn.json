@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "প্রমাণীকরণ আবশ্যক।",
+  "ender.security.access_denied": "ব্যবহারাধিকার প্রত্যাখ্যাত।",
+  "ender.security.csrf_invalid": "অবৈধ CSRF টোকেন।"
+}

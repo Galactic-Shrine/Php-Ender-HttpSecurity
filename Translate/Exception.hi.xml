@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">प्रमाणीकरण की आवश्यकता है।</text>
+  <text key="ender.security.access_denied">प्रवेश देना।</text>
+  <text key="ender.security.csrf_invalid">Invalid सीएसआरएफ टोकन।</text>
+</translations>

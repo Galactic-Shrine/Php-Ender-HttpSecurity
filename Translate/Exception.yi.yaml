@@ -1,0 +1,3 @@
+ender.security.unauthorized: "זקוקים אין זיהוי."
+ender.security.access_denied: "אין די גישה."
+ender.security.csrf_invalid: "אין די CSRF טאָגן."

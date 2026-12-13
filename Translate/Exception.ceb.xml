@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Ang pag-awan sa pag-awan.</text>
+  <text key="ender.security.access_denied">Kini ang access nga negasyon.</text>
+  <text key="ender.security.csrf_invalid">Ang usa ka CSRF token.</text>
+</translations>

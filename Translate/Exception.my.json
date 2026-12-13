@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "လက်မှတ်တံဆိပ်",
+  "ender.security.access_denied": "လက်မှတ်တံဆိပ်",
+  "ender.security.csrf_invalid": "အဆိုပါ CSRF token ကို"
+}

@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Authenticasyon se bezwen.",
+  "ender.security.access_denied": "Aksè te refuse.",
+  "ender.security.csrf_invalid": "Yon token CSRF pa valè."
+}

@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Bekræftelse påkrævet."
+ender.security.access_denied: "Adgang nægtet."
+ender.security.csrf_invalid: "Ugyldig CSRF token."

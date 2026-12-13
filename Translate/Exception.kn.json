@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "ಆದ್ದರಿಂದ ಆಧುನಿಕವಾಗಿ ಪರಿಗಣಿಸಬೇಕು.",
+  "ender.security.access_denied": "ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ",
+  "ender.security.csrf_invalid": "ಸಾರ್ವಜನಿಕವಾಗಿ CSRF token."
+}

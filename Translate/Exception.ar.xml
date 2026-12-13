@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">المصادقة مطلوبة.</text>
+  <text key="ender.security.access_denied">رُفض الوصول.</text>
+  <text key="ender.security.csrf_invalid">رمز CSRF غير صالح.</text>
+</translations>

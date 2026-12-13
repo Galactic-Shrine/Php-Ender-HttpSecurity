@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Атыфікацыя трэба быць."
+ender.security.access_denied: "Доступ адказаны."
+ender.security.csrf_invalid: "Заявы пра абмежаванне CSRF."

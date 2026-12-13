@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Изисква се удостоверяване.",
+  "ender.security.access_denied": "Достъпът отказан.",
+  "ender.security.csrf_invalid": "Невалиден CSRF символ."
+}

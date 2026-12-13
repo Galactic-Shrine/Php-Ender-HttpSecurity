@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="zh-Hans" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.security.unauthorized" xml:space="preserve"><source>Authentication required.</source><target>需要身份验证。</target></trans-unit>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>访问被拒绝。</target></trans-unit>
+      <trans-unit id="ender.security.csrf_invalid" xml:space="preserve"><source>Invalid CSRF token.</source><target>CSRF 令牌无效。</target></trans-unit>
+    </body>
+  </file>
+</xliff>

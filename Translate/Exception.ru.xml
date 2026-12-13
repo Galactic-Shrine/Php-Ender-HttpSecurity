@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Требуется аутентификация.</text>
+  <text key="ender.security.access_denied">Доступ запрещен.</text>
+  <text key="ender.security.csrf_invalid">Инвалидный токен CSRF.</text>
+</translations>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Изисква се удостоверяване.</text>
+  <text key="ender.security.access_denied">Достъпът отказан.</text>
+  <text key="ender.security.csrf_invalid">Невалиден CSRF символ.</text>
+</translations>

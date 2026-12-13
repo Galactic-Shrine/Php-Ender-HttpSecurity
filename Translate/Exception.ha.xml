@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Ma&#x27;aikace ne mai amfani.</text>
+  <text key="ender.security.access_denied">Sauke ne.</text>
+  <text key="ender.security.csrf_invalid">Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin Tsarin</text>
+</translations>

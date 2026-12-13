@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Аутентификацияға ысул менән."
+ender.security.access_denied: "Ғаризаларҙы был отклонен."
+ender.security.csrf_invalid: "Цитата килтереү индексы."

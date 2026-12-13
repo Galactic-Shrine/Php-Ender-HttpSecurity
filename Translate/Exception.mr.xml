@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">सत्यापन आवश्यक आहे.</text>
+  <text key="ender.security.access_denied">प्रवेश अस्वीकार करण्यात आले.</text>
+  <text key="ender.security.csrf_invalid">अत्याधुनिक CSRF टोकन.</text>
+</translations>

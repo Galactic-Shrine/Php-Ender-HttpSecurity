@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Vajalik on autentimine.</text>
+  <text key="ender.security.access_denied">Juurdepääs keelatud.</text>
+  <text key="ender.security.csrf_invalid">Vigane CSRF token.</text>
+</translations>

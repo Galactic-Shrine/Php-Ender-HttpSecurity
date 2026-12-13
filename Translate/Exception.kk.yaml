@@ -1,0 +1,3 @@
+ender.security.unauthorized: "аутентификацияға болады."
+ender.security.access_denied: "Доудан дағдарыста."
+ender.security.csrf_invalid: "Қандай CSRF токендер."

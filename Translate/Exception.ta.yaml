@@ -1,0 +1,3 @@
+ender.security.unauthorized: "authentication தேவை"
+ender.security.access_denied: "Access நிராகரிக்கப்பட்டது"
+ender.security.csrf_invalid: "குழப்பமான CSRF கோப்பை"

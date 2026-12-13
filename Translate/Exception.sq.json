@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Kërkohet autentikimi.",
+  "ender.security.access_denied": "Ndalohet hyrja.",
+  "ender.security.csrf_invalid": "Argument i pavlefshëm CSRF."
+}

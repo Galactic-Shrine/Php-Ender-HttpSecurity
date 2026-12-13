@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "સત્તાધારકતાની જરૂર છે.",
+  "ender.security.access_denied": "access નક્કી કરવામાં આવી છે.",
+  "ender.security.csrf_invalid": "CSRF ટ્રાન્સફર."
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">توثیق درکار.</text>
+  <text key="ender.security.access_denied">رسائی نے انکار کر دیا.</text>
+  <text key="ender.security.csrf_invalid">اس کے بعد سی آر ایف کے نشان میں.</text>
+</translations>

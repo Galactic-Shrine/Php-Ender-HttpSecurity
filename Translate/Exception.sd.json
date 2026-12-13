@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "هويت ڪرڻ ضروري آهي.",
+  "ender.security.access_denied": "انڪار ڪيو ويو.",
+  "ender.security.csrf_invalid": "ڪافرن جو CSRF ڪافرن آهي."
+}

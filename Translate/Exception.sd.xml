@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">هويت ڪرڻ ضروري آهي.</text>
+  <text key="ender.security.access_denied">انڪار ڪيو ويو.</text>
+  <text key="ender.security.csrf_invalid">ڪافرن جو CSRF ڪافرن آهي.</text>
+</translations>

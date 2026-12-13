@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Անհրաժեշտ է ճշմարտություն."
+ender.security.access_denied: "Հաղթանակը հրաժարվել է."
+ender.security.csrf_invalid: "Հեղինակ՝ Invalid CSRF token."

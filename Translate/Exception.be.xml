@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Атыфікацыя трэба быць.</text>
+  <text key="ender.security.access_denied">Доступ адказаны.</text>
+  <text key="ender.security.csrf_invalid">Заявы пра абмежаванне CSRF.</text>
+</translations>

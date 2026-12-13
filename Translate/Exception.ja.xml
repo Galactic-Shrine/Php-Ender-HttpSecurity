@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">認証が必要です。</text>
+  <text key="ender.security.access_denied">アクセスが拒否されました。</text>
+  <text key="ender.security.csrf_invalid">CSRF トークンが無効です。</text>
+</translations>

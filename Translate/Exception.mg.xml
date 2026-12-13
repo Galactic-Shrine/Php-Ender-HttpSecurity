@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Ny fanamarinana dia ilaina.</text>
+  <text key="ender.security.access_denied">Ny fidirana dia voafetra.</text>
+  <text key="ender.security.csrf_invalid">Ny CSRF token dia tsy voafetra.</text>
+</translations>

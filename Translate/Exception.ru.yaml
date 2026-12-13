@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Требуется аутентификация."
+ender.security.access_denied: "Доступ запрещен."
+ender.security.csrf_invalid: "Инвалидный токен CSRF."

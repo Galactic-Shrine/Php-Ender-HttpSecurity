@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">ETENI YA MISENI.</text>
+  <text key="ender.security.access_denied">ETENI YA NAMA</text>
+  <text key="ender.security.csrf_invalid">ETENI YA ETENI YA ETENI YA ETENI YA</text>
+</translations>

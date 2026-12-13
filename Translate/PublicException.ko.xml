@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.security_policy_invalid">보안 정책은 적용 할 수 없습니다.</text>
+</translations>

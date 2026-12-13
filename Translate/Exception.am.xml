@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">ትክክለኛነት ይፈልጋሉ.</text>
+  <text key="ender.security.access_denied">መኖሪያ ቤት ይከማል.</text>
+  <text key="ender.security.csrf_invalid">የ CSRF ፎቶዎች አግኝቷል.</text>
+</translations>

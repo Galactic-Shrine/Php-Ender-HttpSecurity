@@ -1,0 +1,3 @@
+ender.security.unauthorized: "נדרש אימות."
+ender.security.access_denied: "הגישה נדחתה."
+ender.security.csrf_invalid: "אסימון CSRF אינו תקין."

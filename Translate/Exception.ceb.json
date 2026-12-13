@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Ang pag-awan sa pag-awan.",
+  "ender.security.access_denied": "Kini ang access nga negasyon.",
+  "ender.security.csrf_invalid": "Ang usa ka CSRF token."
+}

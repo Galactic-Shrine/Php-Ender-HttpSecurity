@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Эдүүлэлт хэрэглэдэг."
+ender.security.access_denied: "Долоо хоногийн харах."
+ender.security.csrf_invalid: "Хязгааргүй CSRF токен."

@@ -1,0 +1,3 @@
+ender.security.unauthorized: "需要身分驗證。"
+ender.security.access_denied: "存取遭拒。"
+ender.security.csrf_invalid: "CSRF 權杖無效。"

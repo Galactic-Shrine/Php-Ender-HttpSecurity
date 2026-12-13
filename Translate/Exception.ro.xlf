@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ro" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.security.unauthorized" xml:space="preserve"><source>Authentication required.</source><target>Autentificare necesară.</target></trans-unit>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>Acces interzis.</target></trans-unit>
+      <trans-unit id="ender.security.csrf_invalid" xml:space="preserve"><source>Invalid CSRF token.</source><target>Jetoane CSRF nevalide.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

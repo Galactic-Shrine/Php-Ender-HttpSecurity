@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Authentication o‘yadi."
+ender.security.access_denied: "Aksizni qaytadi."
+ender.security.csrf_invalid: "CSRF token o‘yadi."

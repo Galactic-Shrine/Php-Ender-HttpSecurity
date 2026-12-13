@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "ການຢັ້ງຢືນທີ່ຕ້ອງການ",
+  "ender.security.access_denied": "ການສື່ຫຍໍ້ຂອງ :",
+  "ender.security.csrf_invalid": "ສະຫນັບສະຫນູນ CSRF"
+}

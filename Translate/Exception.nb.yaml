@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Autentisering kreves."
+ender.security.access_denied: "Tilgang nektet."
+ender.security.csrf_invalid: "Ugyldig CSRF-token."

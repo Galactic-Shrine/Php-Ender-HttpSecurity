@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Authenticatie is foarkommen.</text>
+  <text key="ender.security.access_denied">De oankomst wurdt neamd.</text>
+</translations>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Agbiruk iti autenticación.</text>
+  <text key="ender.security.access_denied">Agtawenak idi iti negasion.</text>
+  <text key="ender.security.csrf_invalid">Agbiruk iti CSRF.</text>
+</translations>

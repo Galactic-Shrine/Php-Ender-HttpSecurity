@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Mae&#x27;r cynhyrchion yn cael ei wneud.</text>
+  <text key="ender.security.access_denied">Ymchwiliad yn negu.</text>
+  <text key="ender.security.csrf_invalid">Mae&#x27;r cwsmeriaid CSRF yn cael ei ddefnyddio.</text>
+</translations>

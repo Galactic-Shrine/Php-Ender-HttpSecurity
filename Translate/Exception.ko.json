@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "인증이 필요합니다.",
+  "ender.security.access_denied": "접근이 거부되었습니다.",
+  "ender.security.csrf_invalid": "CSRF 토큰이 잘못되었습니다."
+}

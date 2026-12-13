@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Ieu perlu autentikasi."
+ender.security.access_denied: "Aksés ieu ditolak."
+ender.security.csrf_invalid: "Ngeunaan CSRF ieu."

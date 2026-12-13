@@ -1,0 +1,3 @@
+ender.security.unauthorized: "La autenticidá ye necesaria."
+ender.security.access_denied: "El accesu ye negáu."
+ender.security.csrf_invalid: "El xacimientu d'un xacimientu CSRF."

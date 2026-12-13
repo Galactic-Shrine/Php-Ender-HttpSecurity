@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Tunnistaminen vaaditaan.",
+  "ender.security.access_denied": "Pääsy kielletty.",
+  "ender.security.csrf_invalid": "Virheellinen CSRF-polte."
+}

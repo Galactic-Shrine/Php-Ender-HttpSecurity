@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Απαιτείται ταυτοποίηση.",
+  "ender.security.access_denied": "Η πρόσβαση απορρίπτεται.",
+  "ender.security.csrf_invalid": "Μη έγκυρο ενδεικτικό CSRF."
+}

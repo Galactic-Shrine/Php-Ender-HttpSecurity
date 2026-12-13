@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Mae'r cynhyrchion yn cael ei wneud.",
+  "ender.security.access_denied": "Ymchwiliad yn negu.",
+  "ender.security.csrf_invalid": "Mae'r cwsmeriaid CSRF yn cael ei ddefnyddio."
+}

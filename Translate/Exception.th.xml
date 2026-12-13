@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">ต้องการการตรวจสอบสิทธิ์</text>
+  <text key="ender.security.access_denied">การเข้าถึงถูกปฏิเสธ</text>
+  <text key="ender.security.csrf_invalid">สัญลักษณ์ CSSRF ใช้ไม่ได้หรือไม่ถูกต้อง</text>
+</translations>

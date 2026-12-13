@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Potrebna je autentifikacija.",
+  "ender.security.access_denied": "pristup je odbijen.",
+  "ender.security.csrf_invalid": "Nevažeći CSRF token."
+}

@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Aŭtenteco postulis.",
+  "ender.security.access_denied": "Aliro neis.",
+  "ender.security.csrf_invalid": "Envalida CSRF alken."
+}

@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Kimlik doğrulaması gerekiyor."
+ender.security.access_denied: "Erişim reddedildi."
+ender.security.csrf_invalid: "CSRF belirteci geçersiz."

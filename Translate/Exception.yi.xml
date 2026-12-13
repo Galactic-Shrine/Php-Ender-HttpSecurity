@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">זקוקים אין זיהוי.</text>
+  <text key="ender.security.access_denied">אין די גישה.</text>
+  <text key="ender.security.csrf_invalid">אין די CSRF טאָגן.</text>
+</translations>

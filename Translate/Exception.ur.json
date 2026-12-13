@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "توثیق درکار.",
+  "ender.security.access_denied": "رسائی نے انکار کر دیا.",
+  "ender.security.csrf_invalid": "اس کے بعد سی آر ایف کے نشان میں."
+}

@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "La autenticitat es necessària.",
+  "ender.security.access_denied": "L’accés es refusat.",
+  "ender.security.csrf_invalid": "Lo cònsol de CSRF es invalid."
+}

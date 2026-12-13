@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Pesan iku dibutuhake.</text>
+  <text key="ender.security.access_denied">Akses iku ditolak.</text>
+  <text key="ender.security.csrf_invalid">Tembung ing CSRF.</text>
+</translations>

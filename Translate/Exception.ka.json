@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Authentification საჭიროა.",
+  "ender.security.access_denied": "მიმოხილვა არ ჩაწერილა.",
+  "ender.security.csrf_invalid": "Invalid CSRF ტექნოლოგიური ტექნოლოგიური ტექნოლოგიები."
+}

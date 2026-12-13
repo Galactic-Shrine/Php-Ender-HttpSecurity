@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Authentication o‘yadi.</text>
+  <text key="ender.security.access_denied">Aksizni qaytadi.</text>
+  <text key="ender.security.csrf_invalid">CSRF token o‘yadi.</text>
+</translations>

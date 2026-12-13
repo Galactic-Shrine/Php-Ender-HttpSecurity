@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Tunnistaminen vaaditaan.</text>
+  <text key="ender.security.access_denied">Pääsy kielletty.</text>
+  <text key="ender.security.csrf_invalid">Virheellinen CSRF-polte.</text>
+</translations>

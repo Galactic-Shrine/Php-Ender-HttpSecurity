@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Ukunakekelwa kwe-Authentification",
+  "ender.security.access_denied": "inguqulelo",
+  "ender.security.csrf_invalid": "Ngena ngemvume nge-CSRF"
+}

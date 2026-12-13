@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Потребна је аутентификација."
+ender.security.access_denied: "Приступ је одбијен."
+ender.security.csrf_invalid: "Неважећи ЦСРФ токен."

@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Pesan iku dibutuhake.",
+  "ender.security.access_denied": "Akses iku ditolak.",
+  "ender.security.csrf_invalid": "Tembung ing CSRF."
+}

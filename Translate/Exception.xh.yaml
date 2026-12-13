@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Ukucaciswa isicelo."
+ender.security.access_denied: "Ukulungiswa."
+ender.security.csrf_invalid: "I-CSRF token yokusebenza."

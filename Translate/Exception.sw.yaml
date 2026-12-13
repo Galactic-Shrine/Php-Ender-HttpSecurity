@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Uthibitisho unahitajika."
+ender.security.access_denied: "Upatikanaji umekataliwa."
+ender.security.csrf_invalid: "Kuwezesha CSRF."

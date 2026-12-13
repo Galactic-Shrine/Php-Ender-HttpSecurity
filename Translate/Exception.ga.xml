@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Fíordheimhniú ag teastáil.</text>
+  <text key="ender.security.access_denied">Rochtain a dhiúltú.</text>
+  <text key="ender.security.csrf_invalid">chomhartha CSRF marcáilte.</text>
+</translations>

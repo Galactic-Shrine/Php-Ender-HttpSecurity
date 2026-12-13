@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Zahteva se overovitev.",
+  "ender.security.access_denied": "Dostop zavrnjen.",
+  "ender.security.csrf_invalid": "Neveljaven žeton CSRF."
+}

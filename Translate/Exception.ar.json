@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "المصادقة مطلوبة.",
+  "ender.security.access_denied": "رُفض الوصول.",
+  "ender.security.csrf_invalid": "رمز CSRF غير صالح."
+}

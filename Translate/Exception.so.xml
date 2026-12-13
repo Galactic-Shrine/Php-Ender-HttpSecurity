@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Xalabka ah oo ku saabsan.</text>
+  <text key="ender.security.access_denied">Haku waxaa ka mid ah.</text>
+  <text key="ender.security.csrf_invalid">Xalabka Xalabka Xalabka Xalabka</text>
+</translations>

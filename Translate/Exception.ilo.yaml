@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Agbiruk iti autenticación."
+ender.security.access_denied: "Agtawenak idi iti negasion."
+ender.security.csrf_invalid: "Agbiruk iti CSRF."

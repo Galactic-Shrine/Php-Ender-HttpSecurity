@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Hitelesítés szükséges.",
+  "ender.security.access_denied": "Hozzáférés megtagadva.",
+  "ender.security.csrf_invalid": "Érvénytelen CSRF token."
+}

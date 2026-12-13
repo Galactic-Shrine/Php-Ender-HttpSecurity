@@ -1,0 +1,3 @@
+ender.security.unauthorized: "認証が必要です。"
+ender.security.access_denied: "アクセスが拒否されました。"
+ender.security.csrf_invalid: "CSRF トークンが無効です。"

@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "د تصدیق اړتیا لري.",
+  "ender.security.access_denied": "د انټرنیټ د رد.",
+  "ender.security.csrf_invalid": "د CSRF ټیکن نښل کیږي."
+}

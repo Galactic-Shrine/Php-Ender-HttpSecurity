@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Autentifikazioa behar da.",
+  "ender.security.access_denied": "Sarbidea ukatuta.",
+  "ender.security.csrf_invalid": "Baliogabeko CSRF tokena."
+}

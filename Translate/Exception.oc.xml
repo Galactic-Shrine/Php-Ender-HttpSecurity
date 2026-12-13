@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">La autenticitat es necessària.</text>
+  <text key="ender.security.access_denied">L’accés es refusat.</text>
+  <text key="ender.security.csrf_invalid">Lo cònsol de CSRF es invalid.</text>
+</translations>

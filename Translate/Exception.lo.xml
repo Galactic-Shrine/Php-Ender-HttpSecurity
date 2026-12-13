@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">ການຢັ້ງຢືນທີ່ຕ້ອງການ</text>
+  <text key="ender.security.access_denied">ການສື່ຫຍໍ້ຂອງ :</text>
+  <text key="ender.security.csrf_invalid">ສະຫນັບສະຫນູນ CSRF</text>
+</translations>

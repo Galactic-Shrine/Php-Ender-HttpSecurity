@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na"
+ender.security.access_denied: "Ọ bụrụ na ị na-ekwu."
+ender.security.csrf_invalid: "N'ihi na CSRF token."

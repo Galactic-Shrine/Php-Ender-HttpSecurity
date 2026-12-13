@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Аутентификация талап кылынат.",
+  "ender.security.access_denied": "Кирүү мүмкүнчүлүгү четке кагылган.",
+  "ender.security.csrf_invalid": "КСФ белгисинин жараксыздыгы"
+}

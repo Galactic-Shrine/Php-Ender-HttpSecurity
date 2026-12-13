@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Autenticación necesaria."
+ender.security.access_denied: "Acceso denegado."
+ender.security.csrf_invalid: "Inválido CSRF."

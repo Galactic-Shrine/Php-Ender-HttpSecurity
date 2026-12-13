@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Authenticasyon se bezwen.</text>
+  <text key="ender.security.access_denied">Aksè te refuse.</text>
+  <text key="ender.security.csrf_invalid">Yon token CSRF pa valè.</text>
+</translations>

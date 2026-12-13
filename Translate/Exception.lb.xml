@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Authentifizéierung gëtt erforderlich.</text>
+  <text key="ender.security.access_denied">Dat gëtt negéiert.</text>
+  <text key="ender.security.csrf_invalid">Et ass eng CSRF Token.</text>
+</translations>

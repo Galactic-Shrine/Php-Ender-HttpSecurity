@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">လက်မှတ်တံဆိပ်</text>
+  <text key="ender.security.access_denied">လက်မှတ်တံဆိပ်</text>
+  <text key="ender.security.csrf_invalid">အဆိုပါ CSRF token ကို</text>
+</translations>

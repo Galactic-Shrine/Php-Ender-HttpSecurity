@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">ការបញ្ជាក់ដែលត្រូវការ។</text>
+  <text key="ender.security.access_denied">ការចូលរួមត្រូវបានគាត់បង់។</text>
+  <text key="ender.security.csrf_invalid">សាកល្បង CSRF សាកល្បង</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Kailangan ang katiyakan.",
+  "ender.security.access_denied": "Hindi ito matanggap.",
+  "ender.security.csrf_invalid": "Hindi tanggap na CSRF token."
+}

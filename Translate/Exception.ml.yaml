@@ -1,0 +1,3 @@
+ender.security.unauthorized: "സത്യനിഷേധം ആവശ്യമാണ്."
+ender.security.access_denied: "Access നിഷേധിച്ചു"
+ender.security.csrf_invalid: "CSRF ടോണുകൾ"

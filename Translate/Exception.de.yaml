@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Authentifizierung erforderlich."
+ender.security.access_denied: "Zugang verweigert."
+ender.security.csrf_invalid: "Ungültiges CSRF-Token."

@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Fíordheimhniú ag teastáil."
+ender.security.access_denied: "Rochtain a dhiúltú."
+ender.security.csrf_invalid: "chomhartha CSRF marcáilte."

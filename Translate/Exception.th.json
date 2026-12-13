@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "ต้องการการตรวจสอบสิทธิ์",
+  "ender.security.access_denied": "การเข้าถึงถูกปฏิเสธ",
+  "ender.security.csrf_invalid": "สัญลักษณ์ CSSRF ใช้ไม่ได้หรือไม่ถูกต้อง"
+}

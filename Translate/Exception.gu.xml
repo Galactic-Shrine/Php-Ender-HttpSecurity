@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">સત્તાધારકતાની જરૂર છે.</text>
+  <text key="ender.security.access_denied">access નક્કી કરવામાં આવી છે.</text>
+  <text key="ender.security.csrf_invalid">CSRF ટ્રાન્સફર.</text>
+</translations>

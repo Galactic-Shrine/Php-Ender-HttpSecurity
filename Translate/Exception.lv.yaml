@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Nepieciešama autentifikācija."
+ender.security.access_denied: "Piekļuve liegta."
+ender.security.csrf_invalid: "Nederīgs CSRF marķieris."

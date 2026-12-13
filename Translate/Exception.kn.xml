@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">ಆದ್ದರಿಂದ ಆಧುನಿಕವಾಗಿ ಪರಿಗಣಿಸಬೇಕು.</text>
+  <text key="ender.security.access_denied">ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ</text>
+  <text key="ender.security.csrf_invalid">ಸಾರ್ವಜನಿಕವಾಗಿ CSRF token.</text>
+</translations>

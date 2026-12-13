@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Cần xác thực."
+ender.security.access_denied: "Không cho phép truy cập."
+ender.security.csrf_invalid: "Ký hiệu CNRF không hợp lệ."

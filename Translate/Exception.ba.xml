@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Аутентификацияға ысул менән.</text>
+  <text key="ender.security.access_denied">Ғаризаларҙы был отклонен.</text>
+  <text key="ender.security.csrf_invalid">Цитата килтереү индексы.</text>
+</translations>

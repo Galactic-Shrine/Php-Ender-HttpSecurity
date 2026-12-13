@@ -1,0 +1,5 @@
+{
+  "ender.security.unauthorized": "Ṣiṣeto ti o ti o ti wa.",
+  "ender.security.access_denied": "Iṣakoso ni ibamu.",
+  "ender.security.csrf_invalid": "Iṣakoso CSRF akọkọ."
+}

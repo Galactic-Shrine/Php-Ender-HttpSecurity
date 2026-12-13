@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Perlu otentikasi."
+ender.security.access_denied: "Akses ditolak."
+ender.security.csrf_invalid: "Token CSRF tidak valid."

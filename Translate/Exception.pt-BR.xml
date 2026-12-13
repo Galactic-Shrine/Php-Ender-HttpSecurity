@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Autenticação necessária.</text>
+  <text key="ender.security.access_denied">Acesso negado.</text>
+  <text key="ender.security.csrf_invalid">Inválida placa CSRF.</text>
+</translations>

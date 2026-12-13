@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Xüsusilik lazımdır."
+ender.security.access_denied: "Qeydiyyatdan keçdi."
+ender.security.csrf_invalid: "CSRF xətti xətti"

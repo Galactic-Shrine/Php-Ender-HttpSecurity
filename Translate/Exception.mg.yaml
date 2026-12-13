@@ -1,0 +1,3 @@
+ender.security.unauthorized: "Ny fanamarinana dia ilaina."
+ender.security.access_denied: "Ny fidirana dia voafetra."
+ender.security.csrf_invalid: "Ny CSRF token dia tsy voafetra."

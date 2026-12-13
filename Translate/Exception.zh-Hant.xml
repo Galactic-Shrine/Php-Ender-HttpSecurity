@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">需要身分驗證。</text>
+  <text key="ender.security.access_denied">存取遭拒。</text>
+  <text key="ender.security.csrf_invalid">CSRF 權杖無效。</text>
+</translations>

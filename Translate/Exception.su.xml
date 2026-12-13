@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.unauthorized">Ieu perlu autentikasi.</text>
+  <text key="ender.security.access_denied">Aksés ieu ditolak.</text>
+  <text key="ender.security.csrf_invalid">Ngeunaan CSRF ieu.</text>
+</translations>
